@@ -2,6 +2,8 @@
 
 > The internet is calling. Please don't pick up the landline.
 
+**[Listen and download on the official website ↗](https://jontelicious.github.io/56k-reconnect/)** · [Get the complete sound pack](https://github.com/Jontelicious/56k-reconnect/releases/latest)
+
 Five original, synthesized dial-up modem sounds for modern smartphones. Inspired by the whistles, chirps, dialing tones and static of the 56K era. No recorded modem samples, commercial sound effects or external audio assets are used. These are artistic recreations, not protocol-accurate modem signals.
 
 ## Download
