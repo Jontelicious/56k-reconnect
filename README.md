@@ -1,5 +1,7 @@
 # 56K Reconnect
 
+[![56K Reconnect — The internet is calling](assets/social-preview.jpg)](https://jontelicious.github.io/56k-reconnect/)
+
 > The internet is calling. Please don't pick up the landline.
 
 **[Listen and download on the official website ↗](https://jontelicious.github.io/56k-reconnect/)** · [Get the complete sound pack](https://github.com/Jontelicious/56k-reconnect/releases/latest)
