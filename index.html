@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1e1e2e">
+<meta name="description" content="The internet is calling. Five original 56K dial-up modem ringtones and notification sounds for Android and iPhone.">
+<title>56K Reconnect — Dial-up sound pack</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231e1e2e'/%3E%3Crect x='6' y='16' width='52' height='32' rx='5' fill='%23cba6f7'/%3E%3Crect x='10' y='20' width='44' height='24' rx='3' fill='%23313244'/%3E%3Ctext x='32' y='33' text-anchor='middle' font-family='monospace' font-size='12' fill='%23cdd6f4'%3E56K%3C/text%3E%3Ccircle cx='17' cy='39' r='2' fill='%23a6e3a1'/%3E%3Ccircle cx='24' cy='39' r='2' fill='%23a6e3a1'/%3E%3Ccircle cx='31' cy='39' r='2' fill='%23f9e2af'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--base:#1e1e2e;--mantle:#181825;--crust:#11111b;--surface:#313244;--surface2:#45475a;--text:#cdd6f4;--muted:#a6adc8;--lavender:#b4befe;--mauve:#cba6f7;--green:#a6e3a1;--blue:#89b4fa;--yellow:#f9e2af;--red:#f38ba8;--mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--text);background:var(--crust);font:1rem/1.6 var(--sans);min-width:0}a{color:var(--lavender);text-underline-offset:.2em}a:hover{color:var(--mauve)}a:focus-visible,button:focus-visible,audio:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--yellow);outline-offset:4px}button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.55}.wrap{max-width:1080px;margin:auto;padding:24px clamp(14px,4vw,36px) 36px}.skip{position:absolute;top:-100px;left:1rem;z-index:9;background:var(--lavender);color:var(--crust);padding:10px}.skip:focus{top:12px}.window{border:1px solid var(--surface2);border-radius:16px;background:var(--base);overflow:hidden;box-shadow:0 12px 40px #0005}.titlebar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;background:var(--mantle);border-bottom:1px solid var(--surface2);font:600 .72rem/1.4 var(--mono);letter-spacing:.08em;color:var(--lavender)}.window-lights{display:flex;gap:7px;flex-shrink:0}.window-lights i{width:9px;height:9px;border-radius:50%;background:var(--surface2)}.window-lights i:first-child{background:var(--red)}.window-lights i:nth-child(2){background:var(--yellow)}.window-lights i:last-child{background:var(--green)}.hero{padding:clamp(22px,5vw,48px);display:grid;grid-template-columns:1.35fr 1fr;gap:28px;align-items:center}.eyebrow,.label{font:700 .72rem/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}.eyebrow{color:var(--green)}h1,h2,h3,p{margin-top:0}h1{font:800 clamp(2.2rem,7vw,4.35rem)/1.02 var(--mono);letter-spacing:-.07em;margin-bottom:16px;color:var(--lavender)}h1 span{display:block;color:var(--text)}.tagline{font-size:clamp(1rem,2vw,1.2rem);max-width:44ch;margin-bottom:12px}.intro{color:var(--muted);max-width:48ch;margin-bottom:22px}.actions{display:flex;flex-wrap:wrap;gap:10px}.action{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;border:1px solid var(--surface2);border-radius:8px;font-weight:650;text-decoration:none}.action.primary{background:var(--lavender);color:var(--crust);border-color:var(--lavender)}.action.primary:hover{background:var(--mauve);color:var(--crust)}.action:not(.primary):hover{background:var(--surface)}.modem{border:1px solid var(--surface2);border-radius:13px;background:var(--mantle);padding:18px;min-width:0;font-family:var(--mono)}.modem-top{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:.72rem;color:var(--muted)}.modem-brand{font-weight:800;color:var(--lavender);font-size:1.2rem;letter-spacing:-.04em}.leds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:18px 0}.led{border:1px solid var(--surface2);border-radius:6px;padding:8px 2px;text-align:center;font-size:.65rem;color:var(--muted)}.led i{display:block;margin:0 auto 5px;width:10px;height:10px;background:var(--surface2);border-radius:50%}.led.power i{background:var(--green);box-shadow:0 0 9px #a6e3a166}.playing .led.tx i,.playing .led.rx i{background:var(--yellow);animation:blink .7s steps(2,end) infinite}.playing .led.rx i{animation-delay:.2s}.playing .led.cd i{background:var(--green)}.screen{background:var(--crust);border:1px solid var(--surface2);border-radius:8px;padding:14px}.screen-status{display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--green);font-size:.72rem}.screen-status span:last-child{color:var(--muted)}.signal{height:65px;display:flex;gap:4px;align-items:center;margin:10px 0;overflow:hidden}.signal span{flex:1;min-width:1px;height:var(--h);background:var(--lavender);border-radius:2px;transform:scaleY(.10);opacity:.45}.playing .signal span{animation:signal .8s var(--delay) ease-in-out infinite alternate;opacity:1}.status-text{min-height:2.7em;margin:0;font-size:.8rem;color:var(--text);overflow-wrap:anywhere}.screen-foot{font-size:.65rem;color:var(--muted);margin-top:8px}.notice{margin:0;padding:12px 18px;border-top:1px solid var(--surface2);background:var(--mantle);font-size:.82rem;color:var(--yellow)}@keyframes blink{50%{opacity:.3}}@keyframes signal{from{transform:scaleY(.18)}to{transform:scaleY(1)}}section{scroll-margin-top:16px;margin-top:36px}.section-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px}h2{font:750 clamp(1.35rem,3vw,1.75rem)/1.3 var(--mono);color:var(--lavender);margin-bottom:10px}.section-head p{font-size:.8rem;color:var(--muted);margin-bottom:10px}.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:8px 0 16px;padding:10px 14px;border:1px solid var(--surface2);border-radius:8px;background:var(--mantle);font-size:.85rem;color:var(--muted)}.controls[hidden]{display:none}.controls label{color:var(--text);font-weight:600}.controls input{accent-color:var(--lavender);width:clamp(100px,25vw,220px);cursor:pointer}.controls button{margin-left:auto;background:var(--surface);border:1px solid var(--surface2);color:var(--text);border-radius:6px;min-height:40px;padding:6px 12px}.tracks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.track{--accent:var(--lavender);background:var(--base);border:1px solid var(--surface2);border-left:3px solid var(--accent);border-radius:12px;padding:18px;min-width:0;display:flex;flex-direction:column}.track.green{--accent:var(--green)}.track.blue{--accent:var(--blue)}.track.yellow{--accent:var(--yellow)}.track.red{--accent:var(--red)}.track.active{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}.track-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}.index{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:8px;background:var(--surface);color:var(--accent);font:700 1rem var(--mono)}.track h3{color:var(--accent);font:700 1.06rem/1.25 var(--mono);margin:0 0 3px}.duration{font:.75rem var(--mono);color:var(--muted)}.track p{font-size:.9rem;color:var(--muted);margin:0 0 15px;flex:1}.track audio{width:100%;height:44px;display:block;margin:0 0 12px;min-width:0}.downloads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.download{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;min-height:44px;text-decoration:none;background:var(--surface);border:1px solid var(--surface2);border-radius:7px;font:700 .85rem var(--mono);color:var(--text);padding:6px}.download:hover{color:var(--accent);border-color:var(--accent)}.download small{font:400 .72rem var(--sans);color:var(--muted)}.howto{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.howto article{background:var(--base);border:1px solid var(--surface2);border-radius:12px;padding:20px}.howto h3{color:var(--lavender);font-size:1.05rem;margin-bottom:8px}.howto ol{margin:0;padding-left:1.35em;color:var(--muted);font-size:.9rem}.howto li+li{margin-top:8px}code{font-family:var(--mono);color:var(--text);overflow-wrap:anywhere}.footnote{color:var(--muted);font-size:.85rem;margin:14px 0 0}footer{margin-top:36px;border-top:1px solid var(--surface2);padding:20px 0 0;font-size:.8rem;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}footer p{margin:0}footer nav{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:720px){.hero,.tracks,.howto{grid-template-columns:1fr}.wrap{padding-top:12px}.titlebar{font-size:.65rem}.modem{max-width:460px;width:100%}.controls button{margin-left:0}.track{padding:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.playing .signal span{transform:scaleY(.6)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#sounds">Skip to sounds</a>
+<div class="wrap">
+<header class="window">
+  <div class="titlebar"><span>56K RECONNECT / CONNECTION MANAGER</span><span class="window-lights" aria-hidden="true"><i></i><i></i><i></i></span></div>
+  <div class="hero">
+    <div><p class="eyebrow">01 / Open-source sound pack</p><h1>56K<span>RECONNECT</span></h1><p class="tagline">The internet is calling. Please don't pick up the landline.</p><p class="intro">Five original synthesized modem sounds. Relive the dial-up era on your Android or iPhone.</p><div class="actions"><a class="action primary" href="#sounds">Explore sounds ↓</a><a class="action" href="https://github.com/Jontelicious/56k-reconnect/releases/latest">Get the full pack ↗</a></div></div>
+    <div class="modem" id="modem">
+      <div class="modem-top"><span class="modem-brand">RECONNECT</span><span>56K / RETRO</span></div>
+      <div class="leds" aria-hidden="true"><span class="led power"><i></i>PWR</span><span class="led tx"><i></i>TX</span><span class="led rx"><i></i>RX</span><span class="led cd"><i></i>CD</span></div>
+      <div class="screen"><div class="screen-status"><span id="mode">STANDBY</span><span>56,000 BPS*</span></div><div class="signal" aria-hidden="true"><span style="--h:33%;--delay:0s"></span><span style="--h:70%;--delay:-0.11s"></span><span style="--h:32%;--delay:-0.22s"></span><span style="--h:69%;--delay:-0.33s"></span><span style="--h:31%;--delay:-0.44s"></span><span style="--h:68%;--delay:-0.55s"></span><span style="--h:30%;--delay:-0.66s"></span><span style="--h:67%;--delay:-0.77s"></span><span style="--h:29%;--delay:0s"></span><span style="--h:66%;--delay:-0.11s"></span><span style="--h:28%;--delay:-0.22s"></span><span style="--h:65%;--delay:-0.33s"></span><span style="--h:27%;--delay:-0.44s"></span><span style="--h:64%;--delay:-0.55s"></span><span style="--h:26%;--delay:-0.66s"></span><span style="--h:63%;--delay:-0.77s"></span><span style="--h:25%;--delay:0s"></span><span style="--h:62%;--delay:-0.11s"></span><span style="--h:24%;--delay:-0.22s"></span><span style="--h:61%;--delay:-0.33s"></span><span style="--h:23%;--delay:-0.44s"></span><span style="--h:60%;--delay:-0.55s"></span><span style="--h:22%;--delay:-0.66s"></span><span style="--h:59%;--delay:-0.77s"></span></div><p id="status" class="status-text" role="status" aria-live="polite">Ready. Choose a sound below.</p><div class="screen-foot">*Retro display · decorative signal animation</div></div>
+    </div>
+  </div>
+  <p class="notice">♫ Volume warning: these sounds contain intentionally high-pitched tones. Start at a comfortable volume.</p>
+</header>
+<main id="main">
+<section id="sounds" aria-labelledby="sounds-title">
+<div class="section-head"><h2 id="sounds-title">01 / Sound library</h2><p>5 sounds · 10 files · no sign-in</p></div>
+<div class="controls" id="controls" hidden><label for="volume">Preview volume</label><input id="volume" type="range" min="0" max="100" step="1" value="35"><output id="volume-value" for="volume">35%</output><button type="button" id="stop" disabled>■ Stop playback</button></div>
+<p class="footnote" id="device-volume" hidden>On this device, use your hardware volume controls.</p>
+<div class="tracks">
+<article class="track green" aria-labelledby="name-classic">
+  <div class="track-head"><span class="index" aria-hidden="true">01</span><div><h3 id="name-classic">Classic Dial-Up</h3><span class="duration">24 s · Ringtone</span></div></div>
+  <p>The full ritual: dialing, ringback, answering tone and a complete handshake.</p>
+  <audio controls preload="none" aria-label="Preview Classic Dial-Up" data-title="Classic Dial-Up" src="ringtones/android/56k-classic.mp3">Audio playback is not supported in this browser.</audio>
+  <div class="downloads"><a class="download" href="ringtones/android/56k-classic.mp3" download aria-label="Download Classic Dial-Up MP3 for Android">↓ MP3 <small>Android</small></a><a class="download" href="ringtones/iphone/56k-classic.m4r" download aria-label="Download Classic Dial-Up M4R for iPhone">↓ M4R <small>iPhone</small></a></div>
+</article>
+
+<article class="track blue" aria-labelledby="name-instant">
+  <div class="track-head"><span class="index" aria-hidden="true">02</span><div><h3 id="name-instant">Instant Handshake</h3><span class="duration">14 s · Ringtone</span></div></div>
+  <p>Skip the dialing and go straight to the unmistakable digital negotiation.</p>
+  <audio controls preload="none" aria-label="Preview Instant Handshake" data-title="Instant Handshake" src="ringtones/android/56k-instant.mp3">Audio playback is not supported in this browser.</audio>
+  <div class="downloads"><a class="download" href="ringtones/android/56k-instant.mp3" download aria-label="Download Instant Handshake MP3 for Android">↓ MP3 <small>Android</small></a><a class="download" href="ringtones/iphone/56k-instant.m4r" download aria-label="Download Instant Handshake M4R for iPhone">↓ M4R <small>iPhone</small></a></div>
+</article>
+
+<article class="track yellow" aria-labelledby="name-sms">
+  <div class="track-head"><span class="index" aria-hidden="true">03</span><div><h3 id="name-sms">SMS Notification</h3><span class="duration">2.4 s · Notification</span></div></div>
+  <p>A pocket-sized burst of modem chatter for incoming messages.</p>
+  <audio controls preload="none" aria-label="Preview SMS Notification" data-title="SMS Notification" src="ringtones/android/56k-sms.mp3">Audio playback is not supported in this browser.</audio>
+  <div class="downloads"><a class="download" href="ringtones/android/56k-sms.mp3" download aria-label="Download SMS Notification MP3 for Android">↓ MP3 <small>Android</small></a><a class="download" href="ringtones/iphone/56k-sms.m4r" download aria-label="Download SMS Notification M4R for iPhone">↓ M4R <small>iPhone</small></a></div>
+</article>
+
+<article class="track red" aria-labelledby="name-failed">
+  <div class="track-head"><span class="index" aria-hidden="true">04</span><div><h3 id="name-failed">Connection Failed</h3><span class="duration">18 s · Ringtone</span></div></div>
+  <p>An attempted connection that ends in a familiar busy signal.</p>
+  <audio controls preload="none" aria-label="Preview Connection Failed" data-title="Connection Failed" src="ringtones/android/56k-failed.mp3">Audio playback is not supported in this browser.</audio>
+  <div class="downloads"><a class="download" href="ringtones/android/56k-failed.mp3" download aria-label="Download Connection Failed MP3 for Android">↓ MP3 <small>Android</small></a><a class="download" href="ringtones/iphone/56k-failed.m4r" download aria-label="Download Connection Failed M4R for iPhone">↓ M4R <small>iPhone</small></a></div>
+</article>
+
+<article class="track lavender" aria-labelledby="name-hacker">
+  <div class="track-head"><span class="index" aria-hidden="true">05</span><div><h3 id="name-hacker">Hacker Edition</h3><span class="duration">29 s · Ringtone</span></div></div>
+  <p>Retro terminal chirps, keyboard-like effects and an extended handshake.</p>
+  <audio controls preload="none" aria-label="Preview Hacker Edition" data-title="Hacker Edition" src="ringtones/android/56k-hacker.mp3">Audio playback is not supported in this browser.</audio>
+  <div class="downloads"><a class="download" href="ringtones/android/56k-hacker.mp3" download aria-label="Download Hacker Edition MP3 for Android">↓ MP3 <small>Android</small></a><a class="download" href="ringtones/iphone/56k-hacker.m4r" download aria-label="Download Hacker Edition M4R for iPhone">↓ M4R <small>iPhone</small></a></div>
+</article></div>
+</section>
+<section id="install" aria-labelledby="install-title">
+<h2 id="install-title">02 / Install on your phone</h2>
+<div class="howto">
+<article><h3>Android · MP3</h3><ol><li>Download the MP3 you want.</li><li>Move it to the <code>Ringtones/</code> folder, or <code>Notifications/</code> for the SMS sound.</li><li>Choose it in Settings → Sound &amp; vibration.</li></ol></article>
+<article><h3>iPhone · M4R</h3><ol><li>Download the M4R for a supported custom-tone import workflow.</li><li>Alternatively, import the MP3 into GarageBand and export it as a ringtone.</li><li>Choose your custom tone in Settings → Sounds &amp; Haptics.</li></ol></article>
+</div>
+<p class="footnote">Menu names and import support vary by device. Downloading an M4R alone does not install it as an iPhone ringtone.</p>
+</section>
+<section aria-labelledby="about-title"><h2 id="about-title">03 / About the project</h2><p>Made for the joy of retro computing. These are artistic recreations rather than recordings or protocol-accurate modem signals. All sounds are generated from code with no external audio samples. Download, remix and share them freely.</p><p class="footnote">Sounds: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Source: <a href="https://github.com/Jontelicious/56k-reconnect/blob/main/LICENSE">MIT</a>. No analytics, cookies, external scripts or fonts are included by this site.</p></section>
+</main>
+<footer><p>56K RECONNECT · v1.0.0 sound pack · Est. 2026</p><nav aria-label="Project links"><a href="https://github.com/Jontelicious/56k-reconnect">GitHub</a><a href="https://github.com/Jontelicious/56k-reconnect/releases/latest">Releases</a><a href="https://github.com/Jontelicious/56k-reconnect/issues">Feedback</a></nav></footer>
+</div>
+<script>
+"use strict";
+(() => {
+  const players = Array.from(document.querySelectorAll("audio"));
+  const modem = document.getElementById("modem");
+  const mode = document.getElementById("mode");
+  const status = document.getElementById("status");
+  const controls = document.getElementById("controls");
+  const volume = document.getElementById("volume");
+  const output = document.getElementById("volume-value");
+  const stop = document.getElementById("stop");
+  let active = null;
+  let volumeSupported = true;
+  function setVolume(value) {
+    for (const player of players) {
+      try { player.volume = value; if (Math.abs(player.volume - value) > 0.02) volumeSupported = false; }
+      catch (_) { volumeSupported = false; }
+    }
+    output.textContent = Math.round(value * 100) + "%";
+  }
+  function display(player, state, message) {
+    modem.classList.toggle("playing", state === "PLAYING");
+    mode.textContent = state;
+    status.textContent = message;
+    for (const audio of players) audio.closest(".track").classList.toggle("active", audio === player && state === "PLAYING");
+    stop.disabled = !player;
+  }
+  function reset() {
+    active = null;
+    display(null, "STANDBY", "Ready. Choose a sound below.");
+  }
+  setVolume(Number(volume.value) / 100);
+  if (!volumeSupported) {
+    volume.disabled = true;
+    output.textContent = "Device controlled";
+    document.getElementById("device-volume").hidden = false;
+  }
+  controls.hidden = false;
+  volume.addEventListener("input", () => setVolume(Number(volume.value) / 100));
+  for (const player of players) {
+    player.addEventListener("play", () => {
+      active = player;
+      for (const other of players) if (other !== player) other.pause();
+      display(player, "CONNECTING", "Loading: " + player.dataset.title);
+    });
+    player.addEventListener("playing", () => {
+      if (active === player && !player.paused) display(player, "PLAYING", "Now playing: " + player.dataset.title);
+    });
+    player.addEventListener("waiting", () => {
+      if (active === player && !player.paused) display(player, "BUFFERING", "Buffering: " + player.dataset.title);
+    });
+    player.addEventListener("pause", () => {
+      if (active === player && !player.ended) display(player, "PAUSED", "Paused: " + player.dataset.title);
+    });
+    player.addEventListener("ended", () => {
+      if (active === player) {
+        active = null;
+        display(null, "COMPLETE", "Playback complete. Ready to reconnect.");
+      }
+    });
+    player.addEventListener("error", () => {
+      if (active === player || !active) {
+        active = null;
+        display(null, "ERROR", "Preview unavailable. Try the download link below the sound.");
+      }
+    });
+  }
+  stop.addEventListener("click", () => {
+    for (const player of players) {
+      player.pause();
+      if (player.readyState > 0) player.currentTime = 0;
+    }
+    reset();
+  });
+})();
+</script>
+</body>
+</html>
